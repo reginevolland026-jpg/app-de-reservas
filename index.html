@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#123c35">
+  <meta name="description" content="Build your trip with Travel with Flow. Customize your getaway and request a free, no-obligation quote on WhatsApp.">
+  <title>Build Your Trip with Flow | Travel with Flow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Travel with Flow home">
+      <span class="brand-mark">✳</span>
+      <span>TRAVEL <em>WITH FLOW</em></span>
+    </a>
+    <span class="header-note">TRAVEL YOUR WAY</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</p>
+        <h1>Build your trip.<br><span>Find your flow.</span></h1>
+        <p class="hero-description">A little inspiration, a few choices, and a trip that feels like you. Create your getaway and get a free quote from our team.</p>
+        <div class="hero-perks">
+          <span>✓ Personalized assistance</span>
+          <span>✓ No-obligation quote</span>
+        </div>
+      </div>
+      <div class="hero-photo" role="img" aria-label="Beautiful tropical beach destination">
+        <div class="photo-label"><span>✦</span> YOUR JOURNEY, YOUR WAY</div>
+      </div>
+    </section>
+
+    <section class="builder-section" id="trip-builder">
+      <div class="section-heading">
+        <p class="eyebrow">THE FUN PART</p>
+        <h2>Let’s make it yours.</h2>
+        <p>Choose your escape, add your extras, and see your estimated total.</p>
+      </div>
+
+      <div class="builder-grid">
+        <div class="builder-main">
+          <section class="step-card">
+            <div class="step-title"><span class="step-number">01</span><div><h3>Choose your escape</h3><p>3 days / 2 nights · Price per person</p></div></div>
+            <div class="package-grid" id="package-grid">
+              <button class="package-card selected" type="button" data-package="beach" aria-pressed="true">
+                <span class="package-image beach-image"></span>
+                <span class="package-info"><strong>Beach Escape</strong><small>Sun, sea & slow days</small><b>$290 <small>/ person</small></b></span>
+                <span class="checkmark">✓</span>
+              </button>
+              <button class="package-card" type="button" data-package="mountain" aria-pressed="false">
+                <span class="package-image mountain-image"></span>
+                <span class="package-info"><strong>Mountain Escape</strong><small>Fresh air & open trails</small><b>$260 <small>/ person</small></b></span>
+                <span class="checkmark">✓</span>
+              </button>
+              <button class="package-card" type="button" data-package="city" aria-pressed="false">
+                <span class="package-image city-image"></span>
+                <span class="package-info"><strong>City Break</strong><small>Culture, food & discovery</small><b>$310 <small>/ person</small></b></span>
+                <span class="checkmark">✓</span>
+              </button>
+              <button class="package-card" type="button" data-package="allInclusive" aria-pressed="false">
+                <span class="package-image allinclusive-image"></span>
+                <span class="package-info"><strong>All-Inclusive Escape</strong><small>Unwind, we've got you</small><b>$450 <small>/ person</small></b></span>
+                <span class="checkmark">✓</span>
+              </button>
+            </div>
+            <p class="fine-print">Sample starting prices only. Destination, departure city, dates, availability and inclusions must be confirmed by our team.</p>
+          </section>
+
+          <section class="step-card">
+            <div class="step-title"><span class="step-number">02</span><div><h3>Who's coming along?</h3><p>Choose the number of travelers</p></div></div>
+            <div class="traveler-control">
+              <div><strong>Travelers</strong><small>Adults and children</small></div>
+              <div class="counter">
+                <button type="button" id="decrease-travelers" aria-label="Remove one traveler">−</button>
+                <output id="traveler-count" aria-live="polite">2</output>
+                <button type="button" id="increase-travelers" aria-label="Add one traveler">+</button>
+              </div>
+            </div>
+          </section>
+
+          <section class="step-card">
+            <div class="step-title"><span class="step-number">03</span><div><h3>Make it extra special</h3><p>Pick the add-ons that work for you</p></div></div>
+            <div class="extras-list">
+              <label class="extra-row">
+                <span class="extra-icon">🧳</span><span class="extra-copy"><strong>Extra luggage</strong><small>One-time per booking</small></span><b>$45</b>
+                <input type="checkbox" data-extra="luggage"><span class="custom-check"></span>
+              </label>
+              <label class="extra-row">
+                <span class="extra-icon">🛡️</span><span class="extra-copy"><strong>Travel insurance</strong><small>Per person</small></span><b>$25 <small>/ person</small></b>
+                <input type="checkbox" data-extra="insurance"><span class="custom-check"></span>
+              </label>
+              <label class="extra-row">
+                <span class="extra-icon">🚐</span><span class="extra-copy"><strong>Airport transfer</strong><small>One-time per booking</small></span><b>$35</b>
+                <input type="checkbox" data-extra="transfer"><span class="custom-check"></span>
+              </label>
+              <label class="extra-row">
+                <span class="extra-icon">🧭</span><span class="extra-copy"><strong>Guided tour</strong><small>Per person</small></span><b>$50 <small>/ person</small></b>
+                <input type="checkbox" data-extra="tour"><span class="custom-check"></span>
+              </label>
+            </div>
+          </section>
+
+          <section class="step-card details-card">
+            <div class="step-title"><span class="step-number">04</span><div><h3>A few more details</h3><p>Help us personalize your quote</p></div></div>
+            <div class="form-grid">
+              <label>Preferred departure date<input type="date" id="departure-date"></label>
+              <label>Departure city<input type="text" id="departure-city" placeholder="e.g. Quito"></label>
+              <label class="full-width">Your name<input type="text" id="customer-name" placeholder="Full name"></label>
+              <label class="full-width">Anything else we should know? <span class="optional">(optional)</span><textarea id="customer-notes" rows="3" placeholder="Special requests, destination ideas, budget..."></textarea></label>
+            </div>
+          </section>
+        </div>
+
+        <aside class="summary-card">
+          <div class="summary-top"><p class="eyebrow">YOUR GETAWAY</p><h3>Trip summary</h3></div>
+          <div class="summary-package"><div><strong id="summary-package-name">Beach Escape</strong><small id="summary-package-duration">3 days / 2 nights</small></div><span id="summary-package-price">$290 × 2</span></div>
+          <div class="summary-line"><span>Package subtotal</span><strong id="package-subtotal">$580.00</strong></div>
+          <div class="summary-line"><span>Selected extras</span><strong id="extras-subtotal">$0.00</strong></div>
+          <div class="summary-extras" id="summary-extras"><span>No extras selected yet</span></div>
+          <div class="total-block"><span>Estimated total</span><strong id="estimated-total" aria-live="polite">$580.00</strong><small>USD · Subject to confirmation</small></div>
+          <button class="whatsapp-button" id="whatsapp-button" type="button"><span>✆</span> Get my free quote</button>
+          <p class="no-pressure">No payment required. No obligation to book.</p>
+          <div class="trust-note"><span>✦</span><p><strong>Travel with Flow</strong><br>Thoughtful trips. Personal support. More moments worth remembering.</p></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="closing-banner">
+      <p class="eyebrow">LET THE GOOD DAYS BEGIN</p>
+      <h2>Less planning stress.<br><em>More living in the moment.</em></h2>
+      <p>Your next adventure is only a conversation away.</p>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">✳</span><span>TRAVEL <em>WITH FLOW</em></span></a><p>© <span id="current-year"></span> Travel with Flow. Made for the journey.</p></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
